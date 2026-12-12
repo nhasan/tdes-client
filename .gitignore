@@ -12,3 +12,6 @@
 *.log
 .idea
 
+
+# Real settings, kept out of git
+/tdesClient.conf
