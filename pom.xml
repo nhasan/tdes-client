@@ -6,7 +6,7 @@
 
   <groupId>com.flightintel.app</groupId>
   <artifactId>tdes-client</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.0.0</version>
 
   <name>tdes-client</name>
   <!-- FIXME change it to the project's website -->
